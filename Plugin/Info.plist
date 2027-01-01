@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+	<key>CFBundleDevelopmentRegion</key><string>ja</string>
+	<key>CFBundleExecutable</key><string>OtoMAD MIDI Renderer</string>
+	<key>CFBundleIdentifier</key><string>local.otomad.midi.Renderer</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>OtoMAD MIDI Renderer</string>
+	<key>CFBundleDisplayName</key><string>OtoMAD MIDI Renderer</string>
+	<key>CFBundlePackageType</key><string>XPC!</string>
+	<key>CFBundleShortVersionString</key><string>0.1.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>CFBundleSupportedPlatforms</key><array><string>MacOSX</string></array>
+	<key>DTPlatformName</key><string>macosx</string>
+	<key>LSMinimumSystemVersion</key><string>14.0</string>
+	<key>PlugInKit</key><dict>
+		<key>Attributes</key><dict><key>com.apple.protocol</key><string>FxPlug</string><key>com.apple.version</key><string>1.1</string></dict>
+		<key>PrincipalClass</key><string>FxPrincipal</string>
+		<key>Protocol</key><string>PROXPCProtocol</string>
+		<key>Subsystems</key><array><string>NSViewService_PKSubsystem</string></array>
+	</dict>
+	<key>ProPlugDictionaryVersion</key><string>1.0</string>
+	<key>ProPlugDynamicRegistration</key><false/>
+	<key>ProPlugPlugInGroupList</key><array>
+		<dict><key>groupName</key><string>音MAD MIDI</string><key>uuid</key><string>5BC25CB5-46EC-4D27-9CFF-314D9B45899A</string></dict>
+	</array>
+	<key>ProPlugPlugInList</key><array>
+		<dict>
+			<key>className</key><string>OMFilter</string>
+			<key>displayName</key><string>MIDIで動かす</string>
+			<key>group</key><string>5BC25CB5-46EC-4D27-9CFF-314D9B45899A</string>
+			<key>infoString</key><string>MIDIの音に合わせて、レイヤーを反転・回転・弾ませる</string>
+			<key>protocolNames</key><array><string>FxFilter</string></array>
+			<key>uuid</key><string>21C1C8BA-F8C6-435F-A8FC-75FC569E8FA9</string>
+			<key>version</key><string>1.0</string>
+		</dict>
+		<dict>
+			<key>className</key><string>OMGenerator</string>
+			<key>displayName</key><string>MIDIで図形</string>
+			<key>group</key><string>5BC25CB5-46EC-4D27-9CFF-314D9B45899A</string>
+			<key>infoString</key><string>MIDIの音に合わせて、図形やピアノロールを描く</string>
+			<key>protocolNames</key><array><string>FxGenerator</string></array>
+			<key>uuid</key><string>31A9B3E1-6763-478A-B0B9-293383FB4324</string>
+			<key>version</key><string>1.0</string>
+		</dict>
+	</array>
+	<key>XPCService</key><dict>
+		<key>JoinExistingSession</key><true/>
+		<key>RunLoopType</key><string>_NSApplicationMain</string>
+		<key>ServiceType</key><string>Application</string>
+		<key>_AdditionalSubServices</key><dict><key>viewbridge</key><true/></dict>
+	</dict>
+</dict></plist>
