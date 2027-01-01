@@ -1,0 +1,12 @@
+# 組み立てた結果
+build/
+*.dSYM/
+
+# 曲・動画・画像（他人の素材を含むので入れない）
+alice-zone/
+*.mid
+*.wav
+*.mp4
+
+__pycache__/
+.DS_Store
